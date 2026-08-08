@@ -1,0 +1,16 @@
+{
+  "evidence_framework": {
+    "categories": [
+      "Evidence",
+      "User-provided information",
+      "Estimate",
+      "Assumption",
+      "Unknown"
+    ],
+    "quality_levels": {
+      "strong": "Supported by reliable and relevant information.",
+      "moderate": "Some supporting information exists, but local validation is needed.",
+      "weak": "Mostly based on assumptions or limited information."
+    }
+  }
+}
