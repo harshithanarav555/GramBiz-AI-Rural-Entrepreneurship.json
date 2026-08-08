@@ -1,0 +1,34 @@
+{
+  "project": {
+    "name": "GramBiz AI",
+    "subtitle": "From Local Opportunities to Evidence-Based Decisions",
+    "tagline": "Discover Local. Validate with Evidence. Build with Confidence.",
+    "category": "Rural Entrepreneurship",
+    "type": "Generative AI Decision-Support Platform",
+    "core_idea": "Help rural entrepreneurs identify, compare, validate, and prioritize business opportunities using local resources, constraints, evidence, risks, and low-cost experiments.",
+    "usp": "GramBiz AI does not simply tell a rural entrepreneur what business to start. It helps determine which opportunity deserves the next experiment."
+  },
+  "problem_statement": {
+    "title": "Rural Entrepreneurship: From Local Opportunity to the Next Evidence-Based Decision",
+    "problem": "Rural communities possess valuable skills, resources, products, and local knowledge, but potential entrepreneurs often lack structured market intelligence and decision-making support.",
+    "gap": "Business decisions may be based on assumptions, informal advice, or imitation instead of evidence.",
+    "need": "A decision-support system connecting local resources and problems to feasible opportunities, evidence, risks, validation, and the next best action."
+  },
+  "solution": {
+    "description": "An AI-powered platform that analyzes an entrepreneur's local context and generates multiple opportunities, evaluates constraints and evidence, detects assumptions, assesses risks, and recommends a low-cost validation experiment followed by the next best decision.",
+    "principle": [
+      "Local Resource",
+      "Local Problem",
+      "Business Opportunity",
+      "Opportunity Screening",
+      "Evidence Collection",
+      "Assumption Detection",
+      "Feasibility Analysis",
+      "Risk Analysis",
+      "Opportunity Comparison",
+      "Validation Experiment",
+      "Next Best Decision",
+      "Action Roadmap"
+    ]
+  }
+}
