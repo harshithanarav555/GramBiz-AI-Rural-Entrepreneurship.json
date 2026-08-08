@@ -1,0 +1,76 @@
+{
+  "core_features": [
+    [
+      "Local Opportunity Discovery",
+      "Identify business opportunities from local resources, skills, assets, and problems."
+    ],
+    [
+      "Resource-to-Enterprise Mapper",
+      "Map local resources to possible enterprises."
+    ],
+    [
+      "Local Problem-to-Business Mapper",
+      "Convert recurring local problems into potential product or service opportunities."
+    ],
+    [
+      "Constraint Engine",
+      "Filter opportunities using budget, skills, infrastructure, geography, labor, transport, time, and seasonality."
+    ],
+    [
+      "Opportunity Generator",
+      "Generate multiple realistic business opportunities."
+    ],
+    [
+      "Opportunity Comparator",
+      "Compare opportunities using transparent criteria."
+    ],
+    [
+      "Opportunity Evidence Engine",
+      "Separate evidence, user-provided information, assumptions, estimates, and unknowns."
+    ],
+    [
+      "Evidence Quality Analyzer",
+      "Classify evidence as strong, moderate, or weak."
+    ],
+    [
+      "Assumption Detector",
+      "Identify unvalidated assumptions behind an opportunity."
+    ],
+    [
+      "Customer Discovery",
+      "Identify customer segments and generate interview questions."
+    ],
+    [
+      "Competitor Analyzer",
+      "Analyze known competitors without fabricating information."
+    ],
+    [
+      "Business Model Generator",
+      "Create a simplified business model."
+    ],
+    [
+      "Financial Planner",
+      "Provide illustrative financial and break-even estimates when sufficient inputs exist."
+    ],
+    [
+      "Risk Analyzer",
+      "Assess market, financial, supply, operational, seasonal, competition, and infrastructure risks."
+    ],
+    [
+      "Seasonality Analyzer",
+      "Identify seasonal dependencies and diversification opportunities."
+    ],
+    [
+      "Business Idea Validation Lab",
+      "Generate low-cost experiments to test high-risk assumptions."
+    ],
+    [
+      "Next Best Decision Engine",
+      "Recommend the most important next action based on evidence and uncertainty."
+    ],
+    [
+      "30-Day Action Plan",
+      "Turn the next decision into a practical short-term execution plan."
+    ]
+  ]
+}
