@@ -1,0 +1,34 @@
+{
+  "risk_framework": [
+    {
+      "risk": "Low demand",
+      "probability": "Medium",
+      "impact": "High",
+      "mitigation": "Customer validation before major investment."
+    },
+    {
+      "risk": "Raw material shortage",
+      "probability": "Medium",
+      "impact": "High",
+      "mitigation": "Use multiple suppliers and consider seasonal diversification."
+    },
+    {
+      "risk": "Price fluctuation",
+      "probability": "High",
+      "impact": "Medium",
+      "mitigation": "Track local prices and maintain flexible pricing."
+    },
+    {
+      "risk": "Competition",
+      "probability": "Medium",
+      "impact": "Medium",
+      "mitigation": "Differentiate through quality, packaging, convenience, or customer segment."
+    },
+    {
+      "risk": "Seasonal demand",
+      "probability": "High",
+      "impact": "Medium",
+      "mitigation": "Develop complementary products and plan for off-season periods."
+    }
+  ]
+}
