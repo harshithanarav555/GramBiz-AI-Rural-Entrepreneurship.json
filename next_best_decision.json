@@ -1,0 +1,16 @@
+{
+  "final_decision_format": {
+    "title": "Your Next Best Decision",
+    "fields": [
+      "Current opportunity",
+      "Why it appears promising",
+      "Evidence supporting it",
+      "Key unknowns",
+      "Highest-risk assumptions",
+      "Recommended low-cost validation",
+      "Decision rule",
+      "What to do next",
+      "What not to invest in yet"
+    ]
+  }
+}
