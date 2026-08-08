@@ -1,0 +1,26 @@
+{
+  "opportunity_evaluation": {
+    "criteria": [
+      "Local resource availability",
+      "Problem relevance",
+      "Customer demand evidence",
+      "Budget fit",
+      "Skill fit",
+      "Infrastructure fit",
+      "Market accessibility",
+      "Supply reliability",
+      "Seasonality",
+      "Competition",
+      "Operational complexity",
+      "Financial feasibility",
+      "Risk level",
+      "Local value addition",
+      "Local employment potential"
+    ],
+    "score": {
+      "name": "Opportunity Confidence Score",
+      "range": "0-100",
+      "disclaimer": "A decision-support indicator, not a probability of success or guarantee of profitability."
+    }
+  }
+}
