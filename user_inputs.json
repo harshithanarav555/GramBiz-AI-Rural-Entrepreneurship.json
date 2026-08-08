@@ -1,0 +1,24 @@
+{
+  "user_inputs": {
+    "location": "Village/town and state",
+    "available_resources": [],
+    "local_problems": [],
+    "skills": [],
+    "budget_inr": 0,
+    "infrastructure": {
+      "electricity": null,
+      "internet": null,
+      "water": null,
+      "storage": null,
+      "workspace": null,
+      "transportation": null,
+      "cold_storage": null
+    },
+    "target_market": [],
+    "available_labor": null,
+    "time_availability": null,
+    "experience": [],
+    "risk_tolerance": null,
+    "seasonality": null
+  }
+}
