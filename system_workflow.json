@@ -1,0 +1,37 @@
+{
+  "system_workflow": [
+    "Entrepreneur Profile",
+    "Local Resource Input",
+    "Local Problem Input",
+    "Constraint Engine",
+    "Opportunity Generator",
+    "Opportunity Comparison",
+    "Evidence Analyzer",
+    "Assumption Detector",
+    "Risk Analyzer",
+    "Financial Feasibility",
+    "Opportunity Score",
+    "Validation Experiment",
+    "Next Best Decision",
+    "30-Day Action Plan",
+    "Business Growth Roadmap"
+  ],
+  "partyrock_components": [
+    "Entrepreneur Profile",
+    "Local Resource Analyzer",
+    "Local Problem Analyzer",
+    "Opportunity Generator",
+    "Constraint Analyzer",
+    "Opportunity Comparator",
+    "Evidence Analyzer",
+    "Assumption Detector",
+    "Customer Discovery",
+    "Competitor Analyzer",
+    "Business Model Generator",
+    "Financial Planner",
+    "Risk Analyzer",
+    "Validation Lab",
+    "Next Best Decision",
+    "Business Roadmap"
+  ]
+}
