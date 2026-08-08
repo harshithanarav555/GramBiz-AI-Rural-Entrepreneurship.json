@@ -1,0 +1,42 @@
+{
+  "sample_demo": {
+    "scenario": "Rural mango entrepreneur in Andhra Pradesh",
+    "inputs": {
+      "location": "Rural Andhra Pradesh",
+      "resource": "Mangoes",
+      "budget_inr": 200000,
+      "skills": [
+        "Food preparation"
+      ],
+      "workspace": "Small workspace",
+      "electricity": "Available",
+      "cold_storage": "Not available",
+      "market": [
+        "Village",
+        "Nearby town"
+      ]
+    },
+    "opportunities": [
+      "Mango pickle",
+      "Dehydrated mango",
+      "Mango pulp",
+      "Fresh mango distribution"
+    ],
+    "recommended_next_action": "Run a small customer-validation pilot before purchasing processing equipment.",
+    "validation_experiment": {
+      "sample_size": 50,
+      "customer_targets": {
+        "households": 20,
+        "shops": 5,
+        "restaurants": 2
+      },
+      "metrics": [
+        "Willingness to pay",
+        "Taste acceptance",
+        "Repeat purchase interest",
+        "Packaging preference",
+        "Purchase frequency"
+      ]
+    }
+  }
+}
