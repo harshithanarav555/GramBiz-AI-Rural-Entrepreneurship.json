@@ -1,0 +1,20 @@
+{
+  "validation_framework": {
+    "name": "Business Idea Validation Lab",
+    "steps": [
+      "Define the highest-risk hypothesis",
+      "Design a low-cost experiment",
+      "Select target customers",
+      "Create a small prototype or sample",
+      "Collect customer responses",
+      "Measure willingness to pay and repeat interest",
+      "Compare results with predefined decision rules",
+      "Proceed, modify, or reject the opportunity"
+    ],
+    "decision_rules": {
+      "strong_demand": "Proceed to a controlled pilot.",
+      "moderate_demand": "Modify the product, price, customer segment, or distribution and retest.",
+      "weak_demand": "Avoid major investment and consider an alternative opportunity."
+    }
+  }
+}
